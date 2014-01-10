@@ -4,6 +4,6 @@ Welcome to the MDStack wiki!
 
 [BigJobAsync](wiki/BigJobAsync)
 
-[Binding Affinity Calculation](wiki/Binding-Affinity-Calculation)
+[Binding Affinity Calculation](wiki/Binding-Affinity-Calculation) (BAC)
 
 [Ensemble API](wiki/Ensemble-API)
