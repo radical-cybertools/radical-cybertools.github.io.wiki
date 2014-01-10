@@ -2,7 +2,7 @@ Welcome to the MDStack wiki!
 
 [Gromacs on Future Grid](wiki/Gromacs-on-Future-Grid)
 
-[BigJobSimple](wiki/BigJobSimple)
+[BigJobAsync](wiki/BigJobAsync)
 
 [Binding Affinity Calculation](wiki/Binding-Affinity-Calculation)
 
