@@ -32,6 +32,7 @@ cd gromacs-4.6.5
 mkdir build
 cd build
 cmake .. -DGMX_BUILD_OWN_FFTW=ON -DGMX_CPU_ACCELERATION=SSE2
+make
 cd
 cd bin
 ln -s ../proj/gromacs/gromacs-4.6.5/build/src/kernel/grompp
