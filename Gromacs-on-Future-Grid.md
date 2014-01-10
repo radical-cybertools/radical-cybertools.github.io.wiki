@@ -64,16 +64,13 @@ ln -s ../proj/gromacs/gromacs-4.6.5/build/src/kernel/pdb2gmx
 ### India
 
 ```
-module load intel
 module load cmake
-mkdir bin
-cmake .. -DGMX_BUILD_OWN_FFTW=ON -DGMX_CPU_ACCELERATION=SSE2
+<build gromacs as above>
 ```
 
 ### Alamo
 
 ```
-install cmake
-mkdir bin
-cmake .. -DGMX_BUILD_OWN_FFTW=ON -DGMX_CPU_ACCELERATION=SSE2
+<build cmake as above>
+<build gromacs as above>
 ```
