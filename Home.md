@@ -6,3 +6,4 @@ Welcome to the MDStack wiki!
 
 [Binding Affinity Calculation](wiki/Binding-Affinity-Calculation)
 
+[Ensemble API](wiki/Ensemble-API)
