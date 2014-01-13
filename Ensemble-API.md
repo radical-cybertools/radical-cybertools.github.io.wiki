@@ -1,1 +1,1 @@
-Bitbucket: https://bitbucket.org/vivek-balasubramanian/ensembleapi
+Bitbucket: https://bitbucket.org/vivek-balasubramanian/mdensembleapi
