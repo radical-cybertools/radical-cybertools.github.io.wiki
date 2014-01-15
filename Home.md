@@ -7,3 +7,5 @@ Welcome to the MDStack wiki!
 [Binding Affinity Calculation](wiki/Binding-Affinity-Calculation) (BAC)
 
 [Ensemble API](wiki/Ensemble-API)
+
+[Multi-Task Multi-Stage Applications](wiki/Multi-Task-Multi-Stage-Applications)
