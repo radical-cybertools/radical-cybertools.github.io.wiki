@@ -4,11 +4,17 @@ The goal of the MDStack project is to develop a distributed molecular dynamics _
   * Replica Exchange (Rutgers University, Emilio, Melissa)
   * Ensemble/ExTASY (Rice University, Cecilia Clementi, Vivek)
 
-The functional goals of MDStack are defined as follows:
+The goals of MDStack are defined as follows:
 
   * Provide a **stable** and **tested** set of MD task tools to extract low-level, application- and machine-specific complexity from aforementioned projects.
   * Allow the execution of different MD tasks (defined below) locally and remotely, including input and output data transfer.
-  * Provide a simple, homogenous interface (command line tool, API, configuration files) for the different MD tasks.
+  * Provide a simple, homogenous interface (command line tool, API, configuration files) for different MD tasks and application kernels. 
+
+## Architecture
+
+The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobAsync) as infrastructure abstraction layer (job management and file transfer). BigJobAsync currently uses BigJob and SAGA internally to provide this functionality. This might change in the future, but in a non-disruptive way. 
+
+
 
 ## Molecular Dynamics Tasks
 
