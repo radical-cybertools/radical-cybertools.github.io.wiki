@@ -4,6 +4,15 @@ The goal of the MDStack project is to develop a distributed molecular dynamics _
 * Replica Exchange (Rutgers University, Emilio, Melissa)
 * Ensemble/ExTASY (Rice University, Cecilia Clementi, Vivek)
 
+The functional goals of MDStack are defined as follows:
+
+* Allow the execution of different MD 'tasks' (defined below)
+
+## MD Tasks
+
+* Free Energy Calculations
+  * MMPBSA (Amber) 
+
 ## Deadlines and Milestones
 
 The first release of MDStack needs to be ready **the first week of May** when Cecilia Clementi is visiting our group. 
