@@ -6,10 +6,11 @@ The goal of the MDStack project is to develop a distributed molecular dynamics _
 
 The functional goals of MDStack are defined as follows:
 
+  * Provide a **stable** and **tested** set of MD task tools to extract low-level, application- and machine-specific complexity from aforementioned projects.
   * Allow the execution of different MD tasks (defined below) locally and remotely, including input and output data transfer.
   * Provide a simple, homogenous interface (command line tool, API, configuration files) for the different MD tasks.
 
-## MD Tasks
+## Molecular Dynamics Tasks
 
 * Free Energy Calculation
   * [MMPBSA (Amber)](https://www.google.com/search?q=mmpbsa&oq=mmpbsa&aqs=chrome..69i57j69i61j69i59l3j69i61.1779j0j7&sourceid=chrome&espv=210&es_sm=91&ie=UTF-8)
