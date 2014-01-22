@@ -44,6 +44,8 @@ The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobA
   7. Amber(?)-MDTask Integration (Melissa, DL: Feb 21)
 
   8. Experiments and Integration Testing (Ole, Mark, DL: Feb 28)
+     * TROY Experiments
+     * Buildbot integration
 
   9. Milestone 1 Release (Ole, DL: Mar. 5)
  
