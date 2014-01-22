@@ -1,0 +1,10 @@
+The goal of the MDStack project is to develop a distributed molecular dynamics _toolbox_ that allows end scientists to cary our different steps of the MD pipeline on distributed computing resources, mainly XSEDE. Currently the following project are potential _users_ of the MDStack toolbox:
+
+* Binding Affinity Calculation (UCL, P. Coveney, Ole)
+* Replica Exchange (Rutgers University, Emilio, Melissa)
+* Ensemble/ExTASY (Rice University, Cecilia Clementi, Vivek)
+
+## Deadlines and Milestones
+
+The first release of MDStack needs to be ready **the first week of May** when Cecilia Clementi is visiting our group. 
+
