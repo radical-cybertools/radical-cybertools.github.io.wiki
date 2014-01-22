@@ -4,5 +4,5 @@ A Bag-of-Tasks (BoT) represents a classic and the simplest example of task-level
 
 ![namd](mtms-dag.png)
 
-[How the code could look like](https://github.com/marksantcroos/marvin/blob/master/examples/multistage2generic.py)
+[How the code could look like](https://github.com/saga-project/experiments/blob/master/multistage-md/multistage2generic.py)
 
