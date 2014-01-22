@@ -23,19 +23,19 @@ The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobA
 
   1. MDTask application skeleton development (Ole, DL: Feb. 7)
 
-  2. MMPBSA development (Ole, DL: Feb. 7)
+  2. MMPBSA application package development (Ole, DL: Feb. 7)
      * Example Job(s)
      * Example Data
      * Configuration parameters
      * Machine Specifica 
 
-  3. Gromacs development (Vivek, DL: Feb. 7)
+  3. Gromacs application package development (Vivek, DL: Feb. 7)
      * Example Job(s)
      * Example Data
      * Configuration parameters
      * Machine Specifica 
 
-  4. Amber (?) development (Melissa, DL: Feb. 7)
+  4. Amber (?) application package development (Melissa, DL: Feb. 7)
      * Example Job(s)
      * Example Data
      * Configuration parameters
