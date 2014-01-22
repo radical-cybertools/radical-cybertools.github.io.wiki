@@ -6,9 +6,8 @@ The goal of the MDStack project is to develop a distributed molecular dynamics _
 
 The functional goals of MDStack are defined as follows:
 
-* Allow the execution of different MD tasks (defined below) locally and remotely, including input and output data transfer.
-
-* Provide a simple, homogenous interface (command line tool, API, configuration files) for the different MD tasks. 
+  * Allow the execution of different MD tasks (defined below) locally and remotely, including input and output data transfer.
+  * Provide a simple, homogenous interface (command line tool, API, configuration files) for the different MD tasks.
 
 ## MD Tasks
 
