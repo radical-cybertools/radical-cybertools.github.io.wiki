@@ -15,6 +15,29 @@ The goals of MDStack are defined as follows:
 The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobAsync) as infrastructure abstraction layer (job management and file transfer). BigJobAsync currently uses BigJob and SAGA internally to provide this functionality. This might change in the future, but in a non-disruptive way. 
 
 
+# Development Plan
+
+  1. MDTask application skeleton development (Ole, DL: Feb. 7)
+  2. MMPBSA development (Ole, DL: Feb. 7)
+     * Example Job(s)
+     * Example Data
+     * Configuration parameters
+     * Machine Specifica 
+  3. Gromacs development (Vivek, DL: Feb. 7)
+     * Example Job(s)
+     * Example Data
+     * Configuration parameters
+     * Machine Specifica 
+  4. Amber (?) development (Melissa, DL: Feb. 7)
+     * Example Job(s)
+     * Example Data
+     * Configuration parameters
+     * Machine Specifica 
+
+
+ 
+
+
 
 ## Molecular Dynamics Tasks
 
