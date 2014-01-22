@@ -3,6 +3,7 @@ The goal of the MDStack project is to develop a distributed molecular dynamics _
   * Binding Affinity Calculation (UCL, P. Coveney, Ole)
   * Replica Exchange (Rutgers University, Emilio, Melissa)
   * Ensemble/ExTASY (Rice University, Cecilia Clementi, Vivek)
+  * Multi-Task/Multi-Stage (Tom Bishop, Mark)
 
 The goals of MDStack are defined as follows:
 
