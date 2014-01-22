@@ -1,16 +1,18 @@
 The goal of the MDStack project is to develop a distributed molecular dynamics _toolbox_ that allows end scientists to cary our different steps of the MD pipeline on distributed computing resources, mainly XSEDE. Currently the following project are potential _users_ of the MDStack toolbox:
 
-* Binding Affinity Calculation (UCL, P. Coveney, Ole)
-* Replica Exchange (Rutgers University, Emilio, Melissa)
-* Ensemble/ExTASY (Rice University, Cecilia Clementi, Vivek)
+  * Binding Affinity Calculation (UCL, P. Coveney, Ole)
+  * Replica Exchange (Rutgers University, Emilio, Melissa)
+  * Ensemble/ExTASY (Rice University, Cecilia Clementi, Vivek)
 
 The functional goals of MDStack are defined as follows:
 
-* Allow the execution of different MD 'tasks' (defined below)
+* Allow the execution of different MD tasks (defined below) locally and remotely, including input and output data transfer.
+
+* Provide a simple, homogenous interface (command line tool, API, configuration files) for the different MD tasks. 
 
 ## MD Tasks
 
-* Free Energy Calculations
+* Free Energy Calculation
   * MMPBSA (Amber) 
 
 ## Deadlines and Milestones
