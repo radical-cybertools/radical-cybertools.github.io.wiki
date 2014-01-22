@@ -20,6 +20,37 @@ The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobA
 
 **Application Packages** The application packages provide specific configuration files, examples and test data for the individual MDSteps. Application packages are integrated with the **MDTask Skeleton**.
 
+```
+
+
+
+                +-----------+    +-----------+    +-----------+
+                |Step 1 Tool|    |Step 2 Tool|    |Step 3 Tool|
+                +---+-------+    +-----+-----+    +------+----+
+                    |                  |                 |
+                    |                  |                 |
+                    |       +---------------------+      |
+                    |       |         API         |      |
+                    |       +---------------------+      |
+                    |       |   MDTask Skeleton   |      |
+                    +-------+---------------------+------+
+                            |                     |
+                            |                     |
+                 +--------->|                     |<--------+
+                 |          +---------------------+         |
+                 |                     ^                    |
+                 |                     |                    |
+                 |                     |                    |
+           +-----+-------+      +------+------+     +-------+-----+
+           |App Package 1|      |App Package 2|     |App Package 3|
+           |-------------|      |-------------|     |-------------|
+           |             |      |             |     |             |
+           |             |      |             |     |             |
+           +-------------+      +-------------+     +-------------+
+```
+
+[ASCIIFlow Link](http://www.asciiflow.com/#Draw4448477598034508585/85503869)
+
 # Development Plan
 
   1. MDTask application skeleton development (Ole, DL: Feb. 7)
