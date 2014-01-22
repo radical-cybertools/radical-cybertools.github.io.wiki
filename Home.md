@@ -18,23 +18,34 @@ The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobA
 # Development Plan
 
   1. MDTask application skeleton development (Ole, DL: Feb. 7)
+
   2. MMPBSA development (Ole, DL: Feb. 7)
      * Example Job(s)
      * Example Data
      * Configuration parameters
      * Machine Specifica 
+
   3. Gromacs development (Vivek, DL: Feb. 7)
      * Example Job(s)
      * Example Data
      * Configuration parameters
      * Machine Specifica 
+
   4. Amber (?) development (Melissa, DL: Feb. 7)
      * Example Job(s)
      * Example Data
      * Configuration parameters
      * Machine Specifica 
 
+  5. MMPBSA-MDTask Integration (Ole, DL: Feb. 21)
 
+  6. Gromacs-MDTask Integration (Vivek, DL: Feb 21)
+
+  7. Amber(?)-MDTask Integration (Melissa, DL: Feb 21)
+
+  8. Integration Testing (Ole, Mark, DL: Feb 28)
+
+  9. Milestone 1 Release (Ole, DL: Mar. 5)
  
 
 
