@@ -12,7 +12,7 @@ The functional goals of MDStack are defined as follows:
 ## MD Tasks
 
 * Free Energy Calculation
-  * MMPBSA (Amber) 
+  * [MMPBSA (Amber)](https://www.google.com/search?q=mmpbsa&oq=mmpbsa&aqs=chrome..69i57j69i61j69i59l3j69i61.1779j0j7&sourceid=chrome&espv=210&es_sm=91&ie=UTF-8)
 
 ## Deadlines and Milestones
 
