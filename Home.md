@@ -14,6 +14,10 @@ The goals of MDStack are defined as follows:
 
 The MDStack will be based on [BigJobAsync](https://github.com/oleweidner/BigJobAsync) as infrastructure abstraction layer (job management and file transfer). BigJobAsync currently uses BigJob and SAGA internally to provide this functionality. This might change in the future, but in a non-disruptive way. 
 
+### Components 
+
+**MDTask Skeleton**: The MDTask skeleton is an abstract base class that defines the common interface (API) for all MD tasks. It also defines the format for the machine-, application- and kernel specific configuration files (something like [THIS](https://github.com/oleweidner/BigJobAsync/blob/devel/examples/moleculardynamics/freenrg/kernel.py)). It also provides a simple command line tool for non-programatic use.
+
 
 # Development Plan
 
