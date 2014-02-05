@@ -1,1 +1,1 @@
-Bitbucket: https://bitbucket.org/vivek-balasubramanian/mdensembleapi
+Bitbucket: https://github.com/vivek-bala/MDEnsemble
