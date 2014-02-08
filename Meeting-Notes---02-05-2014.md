@@ -20,12 +20,14 @@
 
 **Notes from Vivek**
       
-To-do :-
+* To-do
+
       * Mark, Ole : pseudocode for the pipeline
       * Create a diagram from the whiteboard. 
       * Create MDStack version (1,2,...). Create milestone diagrams. Create intermediate milestones.
       * Get everything working with BJA with performace numbers.
 
-Discussion :-
+* Discussion
+
       * Cybertools will be a landing page (DL : March 15) for saga, saga-pilot, troy, MDStack (not necessarily have to be under the same repo)
 
