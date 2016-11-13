@@ -1,16 +1,16 @@
 
 ## ortelib related
-* [ ] ortelib is merged
-* [ ] ortelib is tested
-* [ ] ortelib deployment and integration is documented
-* [ ] ortelib deployment and integration is verified
-* [ ] communication channel to OpnMPI (Ralf?) exists
+* [ ] ortelib is merged (Jan)
+* [ ] ortelib is tested (Jan)
+* [ ] ortelib deployment and integration is documented (Dec)
+* [ ] ortelib deployment and integration is verified (Dec)
+* [ ] communication channel to OpnMPI (Ralf?) exists (Jan)
 
 ## data related
-* [ ] agent data staging is merged
-* [ ] agent data staging is tested
+* [ ] agent data staging is merged (Nov)
+* [ ] agent data staging is tested (Nov)
 
 ## branch reviews
-* [ ] RP branches are reviewed and handed over
-* [ ] RS branches are reviewed and handed over
+* [x] RP branches are reviewed and handed over (Nov)
+* [x] RS branches are reviewed and handed over (Nov)
 
